@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  background-color: #ffffff;
+  font-family: "DM Mono", monospace;
+  font-weight: 600;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
