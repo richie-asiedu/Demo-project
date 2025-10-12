@@ -10,7 +10,7 @@ export default function Header() {
     <header className="fixed w-full z-50 bg-white/60 backdrop-blur border-b">
       <div className="w-[90%] flex items-center justify-between h-20 m-auto text-nowrap">
         <div className="flex items-center">
-          <div className="font-extrabold text-[18px] md:text-[20px] xl:text-[35px]">📱 FALAADEALS GH</div>
+          <div className="font-extrabold text-[20px] md:text-[25px] xl:text-[40px]">📱 FALAADEALS GH</div>
         </div>
 
         <nav className="hidden md:flex md:flex-nowrap items-center gap-3 ml-3">
