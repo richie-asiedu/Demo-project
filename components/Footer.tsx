@@ -96,7 +96,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-gray-800 mt-8 pt-6 flex flex-col md:flex-row items-center justify-between text-sm text-gray-400">
-          <div>© {new Date().getFullYear()} FAT JOE. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} FALAADEALSGH. All rights reserved.</div>
           <div className="mt-3 md:mt-0 flex gap-4">
             <a href="#privacy" className="hover:text-white">Privacy</a>
             <a href="#terms" className="hover:text-white">Terms</a>
