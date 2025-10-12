@@ -21,9 +21,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 bg-blue-600 rounded flex items-center justify-center font-bold">FJ</div>
+              <div className="w-10 h-10 bg-blue-600 rounded flex items-center justify-center font-bold">FD GH</div>
               <div>
-                <div className="font-bold text-lg">FAT JOE</div>
+                <div className="font-bold text-lg">FALAADEALSGH</div>
                 <div className="text-sm text-gray-400">Premium phones & accessories</div>
               </div>
             </div>

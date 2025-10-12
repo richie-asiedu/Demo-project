@@ -36,7 +36,7 @@ export default function Hero() {
       </div>
       <div className="container relative z-10 text-white flex flex-col items-center mt-[5%]">
         <motion.div initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.8 }} className="text-center">
-          <h1 className="text-4xl xl:text-7xl font-extrabold drop-shadow-lg">UPGRADE YOUR GEAR WITH <span className="text-blue-700 font-sans">FAT JOE</span></h1>
+          <h1 className="text-4xl xl:text-7xl font-extrabold drop-shadow-lg">UPGRADE YOUR GEAR WITH <span className="text-blue-700 font-sans">FALAADEALS</span></h1>
           <p className="mt-4 text-lg text-bold max-w-xl mx-auto drop-shadow">Premium phones, accessories and unbeatable deals — all in one place.</p>
           <div className="mt-6 flex gap-3 justify-center">
             <Link href="#products" className="inline-flex items-center bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg text-white">Shop Now</Link>
